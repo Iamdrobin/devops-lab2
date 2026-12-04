@@ -46,6 +46,7 @@ jobs:
     runs-on: self-hosted
     steps:
       - name: Pull and run the latest image
+        shell: bash
         run: |
           docker pull ${{ secrets.DOCKERHUB_USERNAME }}/devops-lab2:latest
           docker rm -f lab2 || true
